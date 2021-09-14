@@ -12,7 +12,7 @@ Training
 
 Testing
 
-Cross Validation - Train Multiple Models
+Cross Validation (Train Multiple Models)
 
 
 
